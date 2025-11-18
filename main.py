@@ -1,4 +1,5 @@
 import numpy as np
+import time
 
 def rectangle_integration(num_intervals: int) -> float:
     """
